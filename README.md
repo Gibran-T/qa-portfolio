@@ -27,3 +27,21 @@ flowchart TD
     A --> D[Healthcare LIMS]
     A --> E[Automation Suite]
 ```
+
+## 📊 Test Plan Example
+
+**Scope:**
+- Inventory module
+- Sales workflow
+
+**Test Types:**
+- Functional
+- Regression
+- API validation
+
+**Entry Criteria:**
+- Environment available
+- Test data ready
+
+**Exit Criteria:**
+- All critical defects resolved
